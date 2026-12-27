@@ -42,7 +42,7 @@ async function displayCertificate(certId) {
 
     if (cert) {
       const certURL = `${window.location.origin}/verify.html?cert=${cert.id}`;
-      const programLabel = cert.course ? "Course" : "Internship Domain";
+      const programLabel = cert.course ? "Course" : "Practical Training Domain";
       const programValue = cert.course || cert.internship_domain || "N/A";
 
       resultDiv.className = "success";
